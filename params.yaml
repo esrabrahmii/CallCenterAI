@@ -1,0 +1,7 @@
+data:
+  path: data/raw/all_tickets_processed_improved_v3.csv
+
+tfidf_svm:
+  max_features: 5000
+  test_size: 0.2
+  random_state: 42
