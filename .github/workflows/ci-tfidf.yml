@@ -1,0 +1,16 @@
+name: CI – TF-IDF Service
+on:
+  push:
+    paths:
+      - 'src/services/tfidf_service/**'
+      - 'tests/**'
+      - 'requirements.txt'
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    uses: ./.github/workflows/lint-test.yml
+    with:
+      service-path: src.services.tfidf_service
+      service-name: tfidf

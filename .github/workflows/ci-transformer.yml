@@ -1,0 +1,16 @@
+name: CI – Transformer Service
+on:
+  push:
+    paths:
+      - 'src/services/transformer_service/**'
+      - 'tests/**'
+      - 'requirements.txt'
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    uses: ./.github/workflows/lint-test.yml
+    with:
+      service-path: src.services.transformer_service
+      service-name: transformer
